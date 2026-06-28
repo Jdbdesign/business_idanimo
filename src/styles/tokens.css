@@ -1,0 +1,45 @@
+/* Business Idanimo design tokens - design.md Section 2.1 (palette) and 2.4 (components).
+   These CSS custom properties are the single source of truth for raw values.
+   Tailwind classes also map to these colours; never hardcode hex in components. */
+
+:root {
+  /* === 2.1 Brand palette === */
+  --bg-deep: #02111a;
+  --bg-surface: #0d1e26;
+  --bg-subtle: #f5f7f4;
+  --brand-primary: #1b6b3a;
+  --brand-accent: #f5a623;
+  --brand-accent-soft: #fff3dc;
+  --text-primary: #0d1e26;
+  --text-secondary: #5c6b73;
+  --text-inverse: #ffffff;
+  --border: #e2e8e4;
+  --border-dark: #1e3040;
+  --destructive: #c0392b;
+  /* Darkened from the #27AE60 brand green so green TEXT/icons meet WCAG AA
+     (4.5:1) on white and the light workspace, per design.md Section 7. The
+     brighter #27AE60 is retained for graphical fills via --score-green. */
+  --success: #15803d;
+  --warning: #e67e22;
+  --info: #2980b9;
+
+  /* === Score bands (consistent everywhere) ===
+     0-300 red, 301-500 orange, 501-650 yellow, 651-850 green */
+  --score-red: #c0392b;
+  --score-orange: #e67e22;
+  --score-yellow: #f5a623;
+  --score-green: #27ae60;
+
+  /* === 2.4 Component tokens === */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-card: 0 1px 4px rgba(0, 0, 0, 0.07), 0 4px 16px rgba(0, 0, 0, 0.05);
+  --shadow-modal: 0 8px 40px rgba(0, 0, 0, 0.18);
+
+  /* === Motion === */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
